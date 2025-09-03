@@ -1,4 +1,3 @@
-```markdown
 # 📱 Flutter News & Weather Pro  
 
 A **Flutter-based mobile application** that combines **news headlines, weather forecasts, and user interaction features** into one app.  
@@ -31,14 +30,12 @@ Built with **clean architecture (MVVM + Repository Pattern)**, **offline-first c
 
 ## 📂 Project Structure
 ```
-
 lib/
 ├── core/          → errors, utils, constants
 ├── data/          → models, API services, repositories
 ├── ui/            → screens, widgets, state providers
 ├── main.dart      → entry point
-
-````
+```
 
 ---
 
@@ -57,7 +54,7 @@ lib/
 1. Clone repo:  
    ```bash
    git clone https://github.com/your-username/flutter-news-weather-pro.git
-````
+   ```
 
 2. Install dependencies:
 

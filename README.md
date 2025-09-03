@@ -76,5 +76,3 @@ lib/
 
 This project is for **learning & portfolio purposes**.
 Feel free to fork & experiment. 🚀
-
-```

@@ -43,8 +43,6 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
-<<<<<<< HEAD
-=======
 
 # See https://www.dartlang.org/guides/libraries/private-files
 
@@ -75,4 +73,3 @@ doc/api/
 
 .flutter-plugins
 .flutter-plugins-dependencies
->>>>>>> origin/main
